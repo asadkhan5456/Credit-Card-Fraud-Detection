@@ -1,5 +1,7 @@
 # Credit-Card-Fraud-Detection
 
+> **Note:** This is an older learning project and is no longer maintained. The repository is archived (read-only).
+
 As the world is moving toward digitization more security loopholes have been developing every day. And online transaction has become a crucial part of our life and so the threat of cybersecurity.
 So we need a solution which can track the abnormality in our transaction so if a transaction is fraud we can stop it. In this project we have build a model which will predict credit card fraud transaction based on the past dataset.
 
